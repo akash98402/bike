@@ -1,0 +1,20 @@
+
+{
+  "name": "bike-ledgers-mern",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "build": "cd client && npm install && npm run build",
+    "install-all": "npm install && npm install --prefix server && npm install --prefix client",
+    "start": "npx concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm start --prefix server",
+    "client": "npm start --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "name": "BikeLedgers",
+  "description": "An AI-powered account billing and stock management system for bike spare parts shops, featuring automated validation, restocking alerts, and sales predictions.",
+  "requestFramePermissions": []
+}
